@@ -29,7 +29,9 @@
   * then effect > transformation > rotation ![image](https://github.com/user-attachments/assets/c90097c9-1e6d-4fe4-9123-b02fbd16a754)
   * apply rotaion for all frames ![image](https://github.com/user-attachments/assets/a0d80aa0-e83e-4893-ba7f-039dc052c02a)
   * then the animation is made ![image](https://github.com/user-attachments/assets/5636388e-3d66-4ea6-9d4c-d4e0f9d85fc6)
-  * so save it as sequential png files ![image](https://github.com/user-attachments/assets/a3f9cf72-f916-4c71-9fac-68f89bd5d320)
+  * then export as ... to save the sequential png files ![image](https://github.com/user-attachments/assets/a3f9cf72-f916-4c71-9fac-68f89bd5d320)
+  * ![image](https://github.com/user-attachments/assets/79e48b73-fdee-427c-a80a-1e3f1247359e)
+
 
 
 
