@@ -1,7 +1,7 @@
 # Note on what I tried
 
 ## reopening file
-* drag drop for the .pxo file was the easiest to continue the work
+* drag-drop the .pxo file was the easiest to continue the work
 * ![image](https://github.com/user-attachments/assets/bc9c73d3-25d9-47e7-9ac2-5b08d3ad1553)
 
 
