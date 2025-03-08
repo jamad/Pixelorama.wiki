@@ -2,4 +2,7 @@
 
 ## layout change
 * showed all panels
-* ![image](https://github.com/user-attachments/assets/3b07d0f0-ac90-4eae-9939-7a36a4375b70)
+  * ![image](https://github.com/user-attachments/assets/3b07d0f0-ac90-4eae-9939-7a36a4375b70)
+* tested mirror mode
+  * ![image](https://github.com/user-attachments/assets/2c981e8a-f9c6-443d-972a-1039bbae280f)
+
