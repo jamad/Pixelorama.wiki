@@ -34,5 +34,8 @@
 
 
 
+# Some notes
+* it doesn't make any sense to show float for the zoomed pixel. Maybe I need to modify the strangeness.
+  * ![image](https://github.com/user-attachments/assets/14eb0e49-cf95-41c7-868f-17814b405214)
 
 
