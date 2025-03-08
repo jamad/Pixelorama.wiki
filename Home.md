@@ -24,3 +24,7 @@
 ## .png is saved by export as ...
   * ![image](https://github.com/user-attachments/assets/1b0851d8-46d6-4cb4-856b-c15a3a4d4b2f)
 
+## rotate animation
+  * clone several frames ![image](https://github.com/user-attachments/assets/d9b37a14-b7d6-4871-942f-8e0805e5e8fe)
+  * then effect > rotation ![image](https://github.com/user-attachments/assets/c90097c9-1e6d-4fe4-9123-b02fbd16a754)
+
