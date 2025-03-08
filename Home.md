@@ -2,7 +2,8 @@
 
 ## reopening file
 * drag-drop the .pxo file was the easiest to continue the work
-* ![image](https://github.com/user-attachments/assets/bc9c73d3-25d9-47e7-9ac2-5b08d3ad1553)
+  * ![image](https://github.com/user-attachments/assets/bc9c73d3-25d9-47e7-9ac2-5b08d3ad1553)
+
 
 
 ## layout change
@@ -20,4 +21,6 @@
 ## for my use, pixel perfect should be always on
   * ![image](https://github.com/user-attachments/assets/447691a3-9427-40a7-8167-16ff6f819974)
 
+## .png is saved by export as ...
+  * ![image](https://github.com/user-attachments/assets/1b0851d8-46d6-4cb4-856b-c15a3a4d4b2f)
 
