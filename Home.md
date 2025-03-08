@@ -1,5 +1,10 @@
 # Note on what I tried
 
+## reopening file
+* drag drop for the .pxo file was the easiest to continue the work
+* ![image](https://github.com/user-attachments/assets/bc9c73d3-25d9-47e7-9ac2-5b08d3ad1553)
+
+
 ## layout change
 * showed all panels
   * ![image](https://github.com/user-attachments/assets/3b07d0f0-ac90-4eae-9939-7a36a4375b70)
@@ -14,4 +19,5 @@
 
 ## for my use, pixel perfect should be always on
   * ![image](https://github.com/user-attachments/assets/447691a3-9427-40a7-8167-16ff6f819974)
+
 
