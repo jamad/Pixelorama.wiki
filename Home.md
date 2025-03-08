@@ -26,5 +26,7 @@
 
 ## rotate animation
   * clone several frames ![image](https://github.com/user-attachments/assets/d9b37a14-b7d6-4871-942f-8e0805e5e8fe)
-  * then effect > rotation ![image](https://github.com/user-attachments/assets/c90097c9-1e6d-4fe4-9123-b02fbd16a754)
+  * then effect > transformation > rotation ![image](https://github.com/user-attachments/assets/c90097c9-1e6d-4fe4-9123-b02fbd16a754)
+  * apply rotaion for all frames ![image](https://github.com/user-attachments/assets/a0d80aa0-e83e-4893-ba7f-039dc052c02a)
+
 
