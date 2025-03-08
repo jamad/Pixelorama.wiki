@@ -12,3 +12,6 @@
 * also learned the rect represents the size of the Eraser etc
   * ![image](https://github.com/user-attachments/assets/24369111-4e52-4c5d-abba-60caed5d4c8b) by ![image](https://github.com/user-attachments/assets/a5daf3d7-bb3e-44fb-8113-dd6cf72fbc87)
 
+## for my use, pixel perfect should be always on
+  * ![image](https://github.com/user-attachments/assets/447691a3-9427-40a7-8167-16ff6f819974)
+
