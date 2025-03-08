@@ -9,3 +9,6 @@
 * then I could get the red and blue colors are associated to the icon around pointer 
   * ![image](https://github.com/user-attachments/assets/2af66b67-afe4-4a6f-9d36-2036fa825f53)
 
+* also learned the rect represents the size of the Eraser etc
+  * ![image](https://github.com/user-attachments/assets/24369111-4e52-4c5d-abba-60caed5d4c8b) by ![image](https://github.com/user-attachments/assets/a5daf3d7-bb3e-44fb-8113-dd6cf72fbc87)
+
