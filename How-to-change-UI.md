@@ -1,5 +1,5 @@
 ## The summary of the changes done so far
-* removed many languages
+* [removed many languages](https://github.com/jamad/Pixelorama/wiki/How-to-change-UI#then-verified-the-result-change-and-committed-the-change)
 * [removed move, zoom and pan button](https://github.com/jamad/Pixelorama/wiki/How-to-change-UI#and-verified-the-bottons-disappeared)
 * removing in progress for the frame to the left and right 
 
