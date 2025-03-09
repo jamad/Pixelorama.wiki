@@ -27,8 +27,9 @@
 ### tried to find the code by string , so chose polygonal that is expected less place to be used, then found the following 
 * ![image](https://github.com/user-attachments/assets/034fbf1a-1a20-40fd-a645-9f63d8b33c6d)
 
-### then tried to remove the followings
-* ![image](https://github.com/user-attachments/assets/212cbb39-3f11-45c6-8293-022a7effb1f2)
+### then tried to remove them by the following commenting out
+* ![image](https://github.com/user-attachments/assets/18f96566-efbd-4329-bd16-4e2b1330093f)
+
 
 ### and verified the bottons disappeared
 * ![image](https://github.com/user-attachments/assets/eeeac9c9-9d39-4fa8-9229-61344db24f69)
