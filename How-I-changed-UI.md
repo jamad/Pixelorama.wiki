@@ -1,8 +1,7 @@
 ## The summary of the changes done so far
 
-
-* [removed many languages](https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button#then-verified-the-result-change-and-committed-the-change)
 * [removed move, zoom and pan button](https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button) 
+  * side effect during investigation [removed many languages](https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button#then-verified-the-result-change-and-committed-the-change)
 * [removed the buttons to move frame](https://github.com/jamad/Pixelorama/wiki/How-to-change-UI#so-tried-to-use-toggle-visibility-then-i-could-have-what-i-wanted)
 * trying to make the tile mode as default ( and want to make dummies a bit darker ) but found grid makes a difference from the core
 * ![image](https://github.com/user-attachments/assets/35fb7f1b-c3bc-4ba8-b95e-ac5938722661)
