@@ -14,6 +14,8 @@
 
 ### I could not find the code for 3 buttons, so tested to remove some languages
 * ![image](https://github.com/user-attachments/assets/f0f2b794-28ff-4545-a3fe-7be0075cd2b4)
+* ![image](https://github.com/user-attachments/assets/dec1e7bf-6756-4109-bec4-60043348df59)
+
 
 
 wip
