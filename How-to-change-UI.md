@@ -1,10 +1,16 @@
-* I want to try to remove the following buttons that I won't use
+### I want to try to remove the following buttons that I won't use
 * ![image](https://github.com/user-attachments/assets/735dcc90-f0c0-4cd7-914c-373e3c0bd3c0)
 
-* tried to doubleclick on tool, then UI seems to become editable
+### tried to double click on tool, then UI seems to become editable
 * ![image](https://github.com/user-attachments/assets/a85a9f30-fb7d-4c2c-ab3b-af5556c8d739)
 * ![image](https://github.com/user-attachments/assets/d2953e19-38e2-4a7e-94de-8045144a4c3d)
 
+### then double clicked again for the area Tools sit
+* ![image](https://github.com/user-attachments/assets/3172642f-ffc0-4acb-923e-53b6399c2077)
+* ![image](https://github.com/user-attachments/assets/84e171d9-f456-4a84-94c3-bdf9d61c0579)
+
+### then checked script side
+* ![image](https://github.com/user-attachments/assets/d3c7c216-69ac-44cf-9ca5-9525c31f0143)
 
 
 wip
