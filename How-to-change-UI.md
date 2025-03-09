@@ -30,5 +30,9 @@
 ### then tried to remove the followings
 * ![image](https://github.com/user-attachments/assets/212cbb39-3f11-45c6-8293-022a7effb1f2)
 
+### and verified the bottons disappeared
+* ![image](https://github.com/user-attachments/assets/eeeac9c9-9d39-4fa8-9229-61344db24f69)
+
+
 
 wip
