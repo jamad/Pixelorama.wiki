@@ -49,6 +49,8 @@
 * In the same manner, double clicked the buttons then reached the UI themselves
 * ![image](https://github.com/user-attachments/assets/70018cef-3fea-4f04-882f-956445ae499c)
 
-### then deleted them
+### then deleted them, but this time, rebuild failed with many errors
 * ![image](https://github.com/user-attachments/assets/3a1d0a2a-020b-4e74-ac1d-4852e6427abc)
+* ![image](https://github.com/user-attachments/assets/ba558010-baf2-4bcf-90d2-6585bf6f8f6f)
+
 
