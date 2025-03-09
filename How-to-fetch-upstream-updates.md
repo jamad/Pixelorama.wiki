@@ -27,7 +27,32 @@ E:\jamad_files\Pixelorama>git fetch upstream
 E:\jamad_files\Pixelorama>git rebase upstream/master
 error: cannot rebase: You have unstaged changes.
 error: Please commit or stash them.
+```
 
+
+### so , stashed for the change I wanted to keep
+```
 E:\jamad_files\Pixelorama>git stash
 Saved working directory and index state WIP on master: afe1ea93 Update README.md
 ```
+
+### then tried to rebase but got another error
+
+```
+E:\jamad_files\Pixelorama>git rebase upstream/master
+error: The following untracked working tree files would be overwritten by checkout:
+        addons/SmartSlicer/Classes/RegionUnpacker.gd.uid
+        addons/aimg_io/apng_exporter.gd.uid
+        addons/aimg_io/apng_import_plugin.gd.uid
+        addons/aimg_io/apng_importer.gd.uid
+        addons/aimg_io/apng_stream.gd.uid
+.... many files
+```
+
+### so, I had to use the following command
+
+```
+E:\jamad_files\Pixelorama>git stash --include-untracked
+Saved working directory and index state WIP on master: afe1ea93 Update README.md
+```
+
