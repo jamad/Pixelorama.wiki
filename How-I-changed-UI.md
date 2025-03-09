@@ -64,6 +64,9 @@
 ### now, I want to have the tiling mode as default
 * ![image](https://github.com/user-attachments/assets/b504cf1d-8ce6-4a0b-892b-685b0de372a6)
 
+### then found the code by find file in files 
+* ![image](https://github.com/user-attachments/assets/6a8142a5-7f86-4cb8-b5fb-52c852664dac)
+
 
 
 
