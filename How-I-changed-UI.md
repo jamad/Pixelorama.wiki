@@ -3,11 +3,12 @@
 * [removed move, zoom and pan button](https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button) 
   * [removed many languages](https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button#then-verified-the-result-change-and-committed-the-change) << side effect during investigation
 * [removed the buttons to move frame](https://github.com/jamad/Pixelorama/wiki/removed-the-buttons-to-move-frame)
+
+
+## WIP 
 * trying to make the tile mode as default ( and want to make dummies a bit darker ) but found grid makes a difference from the core
 * ![image](https://github.com/user-attachments/assets/35fb7f1b-c3bc-4ba8-b95e-ac5938722661)
  
-
-
 
 ### now, I want to have the tiling mode as default
 * ![image](https://github.com/user-attachments/assets/b504cf1d-8ce6-4a0b-892b-685b0de372a6)
