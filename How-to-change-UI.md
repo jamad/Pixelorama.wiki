@@ -1,7 +1,7 @@
 ## The summary of the changes done so far
 * [removed many languages](https://github.com/jamad/Pixelorama/wiki/How-to-change-UI#then-verified-the-result-change-and-committed-the-change)
 * [removed move, zoom and pan button](https://github.com/jamad/Pixelorama/wiki/How-to-change-UI#and-verified-the-bottons-disappeared)
-* removing in progress for the frame to the left and right 
+* removed the buttons to move frame
 
 ### I want to try to remove the following buttons that I won't use
 * ![image](https://github.com/user-attachments/assets/735dcc90-f0c0-4cd7-914c-373e3c0bd3c0)
