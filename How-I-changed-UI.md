@@ -7,11 +7,6 @@
 * ![image](https://github.com/user-attachments/assets/35fb7f1b-c3bc-4ba8-b95e-ac5938722661)
  
 
-
-### then submitted the change
-* ![image](https://github.com/user-attachments/assets/7cccd3f9-f0b3-46ef-8355-a257d0048a2a)
-
-
 ### now, I want to remove 2 buttons
 * ![image](https://github.com/user-attachments/assets/1a566b9b-2c46-461e-b993-aaf6d365655a)
 * In the same manner, double clicked the buttons then reached the UI themselves
