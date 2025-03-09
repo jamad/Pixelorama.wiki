@@ -56,3 +56,22 @@ E:\jamad_files\Pixelorama>git stash --include-untracked
 Saved working directory and index state WIP on master: afe1ea93 Update README.md
 ```
 
+### then rebase command again. I got a error but the message was short
+
+```
+E:\jamad_files\Pixelorama>git rebase upstream/master
+Auto-merging README.md
+CONFLICT (content): Merge conflict in README.md
+error: could not apply bd28608a... Update README.md
+hint: Resolve all conflicts manually, mark them as resolved with
+hint: "git add/rm <conflicted_files>", then run "git rebase --continue".
+hint: You can instead skip this commit: run "git rebase --skip".
+hint: To abort and get back to the state before "git rebase", run "git rebase --abort".
+hint: Disable this message with "git config advice.mergeConflict false"
+Could not apply bd28608a... Update README.md
+
+E:\jamad_files\Pixelorama>
+```
+
+### Back to Github Desktop, then opened Readme.md in VSCode
+### accepted incoming change then conflict got solved
