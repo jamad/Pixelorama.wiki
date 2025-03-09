@@ -21,3 +21,13 @@ upstream        https://github.com/Orama-Interactive/Pixelorama.git (push)
 E:\jamad_files\Pixelorama>git fetch upstream
 
 ```
+
+### tried to rebase but got some errors
+```
+E:\jamad_files\Pixelorama>git rebase upstream/master
+error: cannot rebase: You have unstaged changes.
+error: Please commit or stash them.
+
+E:\jamad_files\Pixelorama>git stash
+Saved working directory and index state WIP on master: afe1ea93 Update README.md
+```
