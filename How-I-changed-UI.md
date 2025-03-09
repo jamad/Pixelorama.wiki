@@ -67,6 +67,10 @@
 ### then found the code by find file in files 
 * ![image](https://github.com/user-attachments/assets/6a8142a5-7f86-4cb8-b5fb-52c852664dac)
 
+### then searched by Tiles.MODE.BOTH found above
+* ![image](https://github.com/user-attachments/assets/13ca6a97-e938-4788-9581-42ce850fe7b1)
+
+
 
 
 
