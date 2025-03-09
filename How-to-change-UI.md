@@ -46,3 +46,5 @@
 
 ### now, I want to remove 2 buttons
 * ![image](https://github.com/user-attachments/assets/1a566b9b-2c46-461e-b993-aaf6d365655a)
+* In the same manner, double clicked the buttons then reached the UI themselves
+* ![image](https://github.com/user-attachments/assets/70018cef-3fea-4f04-882f-956445ae499c)
