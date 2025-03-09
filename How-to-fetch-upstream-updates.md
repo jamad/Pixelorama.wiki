@@ -75,3 +75,4 @@ E:\jamad_files\Pixelorama>
 
 ### Back to Github Desktop, then opened Readme.md in VSCode
 ### accepted incoming change then conflict got solved
+### Back to Godot4.4, then reimported updated data, then Pixelorama worked fine!
