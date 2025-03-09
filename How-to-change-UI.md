@@ -12,5 +12,8 @@
 ### then checked script side
 * ![image](https://github.com/user-attachments/assets/d3c7c216-69ac-44cf-9ca5-9525c31f0143)
 
+### I could not find the code for 3 buttons, so tested to remove some languages
+* ![image](https://github.com/user-attachments/assets/f0f2b794-28ff-4545-a3fe-7be0075cd2b4)
+
 
 wip
