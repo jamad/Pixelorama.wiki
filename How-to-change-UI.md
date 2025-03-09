@@ -48,3 +48,7 @@
 * ![image](https://github.com/user-attachments/assets/1a566b9b-2c46-461e-b993-aaf6d365655a)
 * In the same manner, double clicked the buttons then reached the UI themselves
 * ![image](https://github.com/user-attachments/assets/70018cef-3fea-4f04-882f-956445ae499c)
+
+### then deleted them
+* ![image](https://github.com/user-attachments/assets/3a1d0a2a-020b-4e74-ac1d-4852e6427abc)
+
