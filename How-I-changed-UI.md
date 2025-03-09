@@ -74,5 +74,8 @@
 ### then searched by Global.current_project.tiles.mode found above 
 * ![image](https://github.com/user-attachments/assets/1d05e9e9-864a-4bd4-bdfc-d53419aa4610)
 
+### then came back to the following and realized it was the place to set default value
+* ![image](https://github.com/user-attachments/assets/bf362d3c-a68a-46fe-97e4-19b3242beff8)
+* `tile_mode_submenu.add_radio_check_item("None", Tiles.MODE.BOTH) `
 
 
