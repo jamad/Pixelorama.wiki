@@ -78,6 +78,7 @@
 
 ### then came back to the following and realized it was the place to set default value
 * ![image](https://github.com/user-attachments/assets/bf362d3c-a68a-46fe-97e4-19b3242beff8)
-* `tile_mode_submenu.add_radio_check_item("None", Tiles.MODE.BOTH) `
+* ![image](https://github.com/user-attachments/assets/a0bd3579-0ff3-4e91-bc10-5bd06ac6d294)
+
 
 
