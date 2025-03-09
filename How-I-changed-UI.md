@@ -71,6 +71,8 @@
 * ![image](https://github.com/user-attachments/assets/13ca6a97-e938-4788-9581-42ce850fe7b1)
 
 
+### then searched by Global.current_project.tiles.mode found above 
+* ![image](https://github.com/user-attachments/assets/1d05e9e9-864a-4bd4-bdfc-d53419aa4610)
 
 
 
