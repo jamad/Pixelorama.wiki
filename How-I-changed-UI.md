@@ -2,7 +2,9 @@
 * [removed many languages](https://github.com/jamad/Pixelorama/wiki/How-to-change-UI#then-verified-the-result-change-and-committed-the-change)
 * [removed move, zoom and pan button](https://github.com/jamad/Pixelorama/wiki/How-to-change-UI#and-verified-the-bottons-disappeared)
 * [removed the buttons to move frame](https://github.com/jamad/Pixelorama/wiki/How-to-change-UI#so-tried-to-use-toggle-visibility-then-i-could-have-what-i-wanted)
-* trying to make the tile mode as default ( and want to make dummies a bit darker ) 
+* trying to make the tile mode as default ( and want to make dummies a bit darker ) but found grid makes a difference from the core
+* ![image](https://github.com/user-attachments/assets/35fb7f1b-c3bc-4ba8-b95e-ac5938722661)
+ 
 
 ### I want to try to remove the following buttons that I won't use
 * ![image](https://github.com/user-attachments/assets/735dcc90-f0c0-4cd7-914c-373e3c0bd3c0)
