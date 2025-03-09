@@ -27,5 +27,8 @@
 ### tried to find the code by string , so chose polygonal that is expected less place to be used, then found the following 
 * ![image](https://github.com/user-attachments/assets/034fbf1a-1a20-40fd-a645-9f63d8b33c6d)
 
+### then tried to remove the followings
+* ![image](https://github.com/user-attachments/assets/212cbb39-3f11-45c6-8293-022a7effb1f2)
+
 
 wip
