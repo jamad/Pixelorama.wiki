@@ -40,3 +40,7 @@
 * ![image](https://github.com/user-attachments/assets/ba39a323-9238-4822-b74e-40783174fb01)
 * ![image](https://github.com/user-attachments/assets/280c140e-15eb-4eba-9947-7e9852442563)
 * ![image](https://github.com/user-attachments/assets/4f052c07-2d9b-456f-93a2-ed13326af328)
+* then also made the figure as integer
+* ![image](https://github.com/user-attachments/assets/442385cd-f128-422d-af61-c2e2a3fbb75f)
+
+
