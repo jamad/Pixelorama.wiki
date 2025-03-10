@@ -15,6 +15,7 @@
 ### now, I want to have the tiling mode as default
 * ![image](https://github.com/user-attachments/assets/b504cf1d-8ce6-4a0b-892b-685b0de372a6)
 
+
 ### then found the code by find file in files 
 * ![image](https://github.com/user-attachments/assets/6a8142a5-7f86-4cb8-b5fb-52c852664dac)
 
@@ -37,4 +38,5 @@
 ### ymd20250310
 * focused on the dirty ruler, so cleaned it up
 * ![image](https://github.com/user-attachments/assets/ba39a323-9238-4822-b74e-40783174fb01)
-
+* ![image](https://github.com/user-attachments/assets/280c140e-15eb-4eba-9947-7e9852442563)
+* ![image](https://github.com/user-attachments/assets/4f052c07-2d9b-456f-93a2-ed13326af328)
