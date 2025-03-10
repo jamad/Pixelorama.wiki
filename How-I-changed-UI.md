@@ -1,8 +1,10 @@
 ## The summary of the changes done so far
 
+* ymd20250310 I did not like ruler, so simplified the code ![image](https://github.com/user-attachments/assets/cb7f4c69-2733-4a44-a3bb-1473ac738c9f)
 * [removed move, zoom and pan button](https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button) 
   * [removed many languages](https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button#then-verified-the-result-change-and-committed-the-change) << side effect during investigation
 * [removed the buttons to move frame](https://github.com/jamad/Pixelorama/wiki/removed-the-buttons-to-move-frame)
+
 
 
 ## WIP 
