@@ -1,7 +1,7 @@
 ## The summary of the changes done so far
 
 * ymd20250310 [I did not like ruler, so simplified the code](https://github.com/jamad/Pixelorama/wiki/How-I-changed-UI#ymd20250310-cleaning-ruler) ![image](https://github.com/user-attachments/assets/b7f0bf24-a1da-4c03-a46c-0b3da9c0c3c9)
-* [removed move, zoom and pan button](https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button) 
+* [removed move, zoom and pan button](https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button) ![image](https://github.com/user-attachments/assets/2c006ba8-d5ad-4876-886d-74570a351ac8)
   * [removed many languages](https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button#then-verified-the-result-change-and-committed-the-change) << side effect during investigation
 * [removed the buttons to move frame](https://github.com/jamad/Pixelorama/wiki/removed-the-buttons-to-move-frame)
 
