@@ -1,3 +1,19 @@
+# Summary
+* the executed commands
+```
+git remote add upstream https://github.com/Orama-Interactive/Pixelorama.git
+git remote -v
+git fetch upstream
+git checkout main
+git branch
+git fetch upstream
+git rebase upstream/master
+git stash
+git rebase upstream/master
+git stash --include-untracked
+git rebase upstream/master
+```
+
 ## what I did 
 ### opened cmd in GithubDesktop
 * ![image](https://github.com/user-attachments/assets/06d5498e-78e0-4c92-ab64-c56b990a15a2)
