@@ -42,5 +42,10 @@
 * ![image](https://github.com/user-attachments/assets/4f052c07-2d9b-456f-93a2-ed13326af328)
 * then also made the figure as integer
 * ![image](https://github.com/user-attachments/assets/442385cd-f128-422d-af61-c2e2a3fbb75f)
+* ![image](https://github.com/user-attachments/assets/e2c33eae-c3f0-4345-a578-55d72a62c4b4)
+* then I liked the change
+* ![image](https://github.com/user-attachments/assets/4830e2eb-f0bf-4997-af87-dca2dacc8a17)
+
+
 
 
