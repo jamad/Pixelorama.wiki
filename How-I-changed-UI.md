@@ -34,4 +34,7 @@
 
 
 
+### ymd20250310
+* focused on the dirty ruler, so cleaned it up
+* ![image](https://github.com/user-attachments/assets/ba39a323-9238-4822-b74e-40783174fb01)
 
