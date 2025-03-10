@@ -32,6 +32,8 @@
   * then export as ... to save the sequential png files ![image](https://github.com/user-attachments/assets/a3f9cf72-f916-4c71-9fac-68f89bd5d320)
   * ![image](https://github.com/user-attachments/assets/79e48b73-fdee-427c-a80a-1e3f1247359e)
 
+# ymd20250310 tested 3D layer
+* ![image](https://github.com/user-attachments/assets/307b9ee4-7ee0-4e96-be9e-e33d82926b0c)
 
 
 # Some notes
