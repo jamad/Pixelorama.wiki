@@ -37,6 +37,10 @@
 * ![image](https://github.com/user-attachments/assets/3f2d0437-6575-4933-9ada-f079b1d0766a)
 * oh, the tool got a crash ...
 * so, temporarily disabled this change https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button
+* then the tool did not get the crash
+* ![image](https://github.com/user-attachments/assets/ede0dd5b-35c6-4d5d-887d-2afa68e4588d)
+* will continue it later ...
+
 
 
 
