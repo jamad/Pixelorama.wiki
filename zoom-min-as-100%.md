@@ -3,5 +3,7 @@
 * so changed the min value from 1 to 100
 * ![image](https://github.com/user-attachments/assets/e183e725-2d8a-4574-9266-cf3dc2b2d240)
 
-
+* then verified the min value became 100% when using the slider
+* but it caused another bug that mouse wheel drag can go under 100%
+* to be continued ...
 
