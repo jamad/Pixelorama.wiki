@@ -6,6 +6,7 @@
 * then verified the min value became 100% when using the slider
 * but it caused another bug that mouse wheel drag can go under 100%
 * I wonder the following can be changed to 100?
-* ![Uploading image.png…]()
+* ![image](https://github.com/user-attachments/assets/c710b26a-aaf9-4e91-89fc-20d0c9fd4ad2)
+
 * to be continued ...
 
