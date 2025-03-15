@@ -15,6 +15,9 @@
 * Pixelorama\src\UI\TopMenuContainer\TopMenuContainer.tscn
 * ![image](https://github.com/user-attachments/assets/f1c27286-f5d7-4505-8855-4adbff7666f9)
 
+* Pixelorama\src\UI\Canvas\CanvasCamera.gd
+* ![image](https://github.com/user-attachments/assets/8117003d-7f56-4c89-ab08-2217f811c05e)
+
 
 * to be continued ...
 
