@@ -29,7 +29,10 @@
 
 * then when I made the tiling mode on, I wanted to show the grid only for the center area
   * ![image](https://github.com/user-attachments/assets/16a39549-fb94-407c-b084-37968b41c4fa)
-  * wip...
+* investigated the found the following
+  * ![image](https://github.com/user-attachments/assets/0fa605d5-1c4c-48e6-83df-42ee31f8a95c)
+
+
 
 
 
