@@ -27,4 +27,9 @@
   * ![image](https://github.com/user-attachments/assets/82bbb919-6ef5-46e2-9088-a87897860714)
   * https://github.com/jamad/Pixelorama/commit/7443c234540b7654bfe813ad320e5d87199b7628
 
+* then when I made the tiling mode on, I wanted to show the grid only for the center area
+  * ![image](https://github.com/user-attachments/assets/16a39549-fb94-407c-b084-37968b41c4fa)
+  * wip...
+
+
 
