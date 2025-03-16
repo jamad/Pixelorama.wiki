@@ -25,6 +25,6 @@
 * cleaned the menu option by commenting out the line
   * ![image](https://github.com/user-attachments/assets/c7c248cf-26dd-4008-9f91-7b2c5238f8a4)
   * ![image](https://github.com/user-attachments/assets/82bbb919-6ef5-46e2-9088-a87897860714)
-
+  * https://github.com/jamad/Pixelorama/commit/7443c234540b7654bfe813ad320e5d87199b7628
 
 
