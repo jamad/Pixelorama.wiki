@@ -7,5 +7,8 @@
 * actually, I wonder how crop works then found no document 
 * ![image](https://github.com/user-attachments/assets/2cae70ab-1d30-48dd-8cb1-13979551b848)
 * then decided to remove it , too
+* so first change  https://github.com/jamad/Pixelorama/commit/25e4fdd55350c9a070d222c0bcf5845a536574b9
+* ![image](https://github.com/user-attachments/assets/103a5c63-8209-4d7d-8337-1329147de916)
+
 
 
