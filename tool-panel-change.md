@@ -6,5 +6,6 @@
 * and before sorting, decided to remove some tool menus ( if I need it again, will revert it in the future ) 
 * actually, I wonder how crop works then found no document 
 * ![image](https://github.com/user-attachments/assets/2cae70ab-1d30-48dd-8cb1-13979551b848)
+* then decided to remove it , too
 
 
