@@ -38,3 +38,8 @@
 ### then submitted the change
 * ![image](https://github.com/user-attachments/assets/7cccd3f9-f0b3-46ef-8355-a257d0048a2a)
 
+# ymd20250316 reverted the pan menu
+* because add 3d layer caused the crash without the pan tool
+* ![image](https://github.com/user-attachments/assets/4415b1f3-6bde-4a55-85b9-0946982b1946)
+* maybe I will remove pan again with the code change for the 3d layer 
+
