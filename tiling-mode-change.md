@@ -26,6 +26,10 @@
   * ![image](https://github.com/user-attachments/assets/c7c248cf-26dd-4008-9f91-7b2c5238f8a4)
   * ![image](https://github.com/user-attachments/assets/82bbb919-6ef5-46e2-9088-a87897860714)
   * https://github.com/jamad/Pixelorama/commit/7443c234540b7654bfe813ad320e5d87199b7628
+* later, found the menu seems broken in terms of the index because mirror mode was on by show grid
+  * ![image](https://github.com/user-attachments/assets/e4bf0b16-b463-4301-93ec-22108b464609)
+
+---
 
 * then when I made the tiling mode on, I wanted to show the grid only for the center area
   * ![image](https://github.com/user-attachments/assets/16a39549-fb94-407c-b084-37968b41c4fa)
