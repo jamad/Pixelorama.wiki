@@ -22,6 +22,8 @@
 * and tested its behavior and decided to remove it for my use
   * ![image](https://github.com/user-attachments/assets/1902e2fb-c0a5-462c-b213-484199700a5a)
   * ![image](https://github.com/user-attachments/assets/353ed701-fd97-4ef3-8d4b-35250d7b7ad0)
+* cleaned the menu option
+  * ![image](https://github.com/user-attachments/assets/c7c248cf-26dd-4008-9f91-7b2c5238f8a4)
 
 
 
