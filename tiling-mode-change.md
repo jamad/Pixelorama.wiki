@@ -19,5 +19,8 @@
   * ![image](https://github.com/user-attachments/assets/e92e26a9-e659-4b68-8ac5-0ae2a4c2a2a0)
 * then saw the dialog for my first time
   * ![image](https://github.com/user-attachments/assets/0742b0be-9813-4e6b-aac3-7b56fa05cb09)
+* and tested its behavior and decided to remove it for my use
+  * ![image](https://github.com/user-attachments/assets/353ed701-fd97-4ef3-8d4b-35250d7b7ad0)
+
 
 
