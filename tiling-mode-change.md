@@ -20,6 +20,7 @@
 * then saw the dialog for my first time
   * ![image](https://github.com/user-attachments/assets/0742b0be-9813-4e6b-aac3-7b56fa05cb09)
 * and tested its behavior and decided to remove it for my use
+  * ![image](https://github.com/user-attachments/assets/1902e2fb-c0a5-462c-b213-484199700a5a)
   * ![image](https://github.com/user-attachments/assets/353ed701-fd97-4ef3-8d4b-35250d7b7ad0)
 
 
