@@ -31,8 +31,10 @@
   * ![image](https://github.com/user-attachments/assets/16a39549-fb94-407c-b084-37968b41c4fa)
 * investigated the found the following
   * ![image](https://github.com/user-attachments/assets/0fa605d5-1c4c-48e6-83df-42ee31f8a95c)
-
-
+* and removed most of the lines
+  * ![image](https://github.com/user-attachments/assets/2e13e220-96cc-47f3-a7cf-cbf36420293a)
+* the result was fine for me
+  * ![image](https://github.com/user-attachments/assets/a966ada4-2394-41d3-b702-d513f786bfa8)
 
 
 
