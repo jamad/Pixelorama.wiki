@@ -4,7 +4,7 @@
   * https://github.com/jamad/Pixelorama/wiki/ymd20250315-zoom-min-as-100%25  
   * and rotation can be snapped to 15 degrees ![image](https://github.com/user-attachments/assets/5ab4fb36-e883-4705-8ad7-78d8863fd2e7)
 * ymd20250310 [I did not like ruler, so simplified the code](https://github.com/jamad/Pixelorama/wiki/How-I-changed-UI#ymd20250310-cleaning-ruler) ![image](https://github.com/user-attachments/assets/b7f0bf24-a1da-4c03-a46c-0b3da9c0c3c9)
-* [removed move, zoom and pan button](https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button) ![image](https://github.com/user-attachments/assets/2c006ba8-d5ad-4876-886d-74570a351ac8)
+* removed move, zoom and pan button https://github.com/jamad/Pixelorama/wiki/ymd20250316-removed-move,-zoom-and-pan-button ![image](https://github.com/user-attachments/assets/2c006ba8-d5ad-4876-886d-74570a351ac8)
   * [removed many languages](https://github.com/jamad/Pixelorama/wiki/removed-move,-zoom-and-pan-button#then-verified-the-result-change-and-committed-the-change) << side effect during investigation
 * [removed the buttons to move frame](https://github.com/jamad/Pixelorama/wiki/removed-the-buttons-to-move-frame)
 
