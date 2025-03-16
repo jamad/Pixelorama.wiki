@@ -15,5 +15,9 @@
 * ![image](https://github.com/user-attachments/assets/0a8ff369-1c99-411b-aa0e-6d851331591f)
 * anyway, tried to fix the value
 * ![image](https://github.com/user-attachments/assets/c724c892-f6f5-42a2-89ca-4e043f36d846)
+* actually tried to toggle the eye icon
+  * ![image](https://github.com/user-attachments/assets/aac9efc1-3b45-4a49-859f-2362262235b5)
+* then saw the dialog for my first time
+  * ![image](https://github.com/user-attachments/assets/0742b0be-9813-4e6b-aac3-7b56fa05cb09)
 
 
