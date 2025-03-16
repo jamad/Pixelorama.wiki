@@ -44,7 +44,7 @@
 
 
 
-# Some notes
+# Some notes  >> [already done](https://github.com/jamad/Pixelorama/wiki/How-I-changed-UI) 
 * it doesn't make any sense to show float for the zoomed pixel. Maybe I need to modify the strangeness. The grid did not behave pixel perfect
   * ![image](https://github.com/user-attachments/assets/14eb0e49-cf95-41c7-868f-17814b405214)  ![image](https://github.com/user-attachments/assets/05e87f31-e856-4ff9-957d-2c110669e579)
 * actually, float is not necessary for pixel, I try to have it as integer
