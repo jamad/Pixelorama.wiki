@@ -11,5 +11,9 @@
   * ![image](https://github.com/user-attachments/assets/e05893e5-21b9-4917-a756-a84562e818c0)
   * https://github.com/jamad/Pixelorama/commit/d44fe7fa6265c3524299d266a798f4d236e1a3d6
 
+### then wondered why the duplicated line here
+* ![image](https://github.com/user-attachments/assets/0a8ff369-1c99-411b-aa0e-6d851331591f)
+* anyway, tried to fix the value
+* ![image](https://github.com/user-attachments/assets/c724c892-f6f5-42a2-89ca-4e043f36d846)
 
 
