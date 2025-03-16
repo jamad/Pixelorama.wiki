@@ -10,5 +10,10 @@
 * so first change  https://github.com/jamad/Pixelorama/commit/25e4fdd55350c9a070d222c0bcf5845a536574b9
 * ![image](https://github.com/user-attachments/assets/103a5c63-8209-4d7d-8337-1329147de916)
 
+## Note
+* while testing, the line tool is good 
+* ![image](https://github.com/user-attachments/assets/90afaecc-330b-4d65-bd41-f949a6f3fffb)
+* and the tool could be better if it was available in tiled non center area, as well as more constraint for tangency like 3:1 
+ 
 
 
