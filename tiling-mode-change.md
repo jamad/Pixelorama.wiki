@@ -28,6 +28,9 @@
   * https://github.com/jamad/Pixelorama/commit/7443c234540b7654bfe813ad320e5d87199b7628
 * later, found the menu seems broken in terms of the index because mirror mode was on by show grid
   * ![image](https://github.com/user-attachments/assets/e4bf0b16-b463-4301-93ec-22108b464609)
+* so reverted it temporarily and will nuke it properly in the future 
+  * ![image](https://github.com/user-attachments/assets/9eeb8e88-8ed4-46f6-b985-ce72cda0df35)
+
 
 ---
 
