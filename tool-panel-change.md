@@ -14,6 +14,9 @@
 * while testing, the line tool is good 
 * ![image](https://github.com/user-attachments/assets/90afaecc-330b-4d65-bd41-f949a6f3fffb)
 * and the tool could be better if it was available in tiled non center area, as well as more constraint for tangency like 3:1 
+* then decided to promote it as my 3rd tool
+* ![image](https://github.com/user-attachments/assets/1eb2d174-fea9-47c0-99d4-e1a7f7b23e01)
+* https://github.com/jamad/Pixelorama/commit/d979d4ffe0a10a6c5aabb2ef191456f1e13860fd
  
 
 
