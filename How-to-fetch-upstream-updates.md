@@ -3,7 +3,7 @@
 * cmd : `git fetch upstream`
 * cmd : `git stash --include-untracked`
 * cmd : `git rebase upstream/master`
-* Github Desktop : accepted incoming change to solve conflict
+* Github Desktop : accepted incoming change to solve conflict , save , continue 
 * Github Desktop : wait rebase finish
 * Godot 4.4 : reimported update
 
